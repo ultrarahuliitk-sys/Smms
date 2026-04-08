@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact SMMS Services for digital marketing, website design, development, SaaS, and support services in the U.S." />
+  <title>Contact Us | SMMS Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Domine:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">SMMS <span>Services</span></a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="active">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-header">
+      <div class="container">
+        <p class="eyebrow">Contact Us</p>
+        <h1>Let’s Discuss Your Project</h1>
+        <p class="lead">Tell us about your business objectives and we’ll recommend a practical strategy to help you grow.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div>
+          <h2>Get in Touch</h2>
+          <p><strong>Phone:</strong> <a href="tel:8445822573">844-582-2573</a></p>
+          <p><strong>Email:</strong> <a href="mailto:support@smmsservices.com">support@smmsservices.com</a></p>
+          <p><strong>Website:</strong> <a href="https://smmsservices.com" target="_blank" rel="noopener">smmsservices.com</a></p>
+          <p><strong>Service Hours:</strong> Monday to Friday, 9:00 AM – 6:00 PM (U.S. business hours)</p>
+          <p>If your request is urgent, please call our support line directly for faster response.</p>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+
+          <label for="company">Company Name</label>
+          <input type="text" id="company" name="company" placeholder="Your company" />
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+          <label for="service">Service Interested In</label>
+          <select id="service" name="service" required>
+            <option value="">Select a service</option>
+            <option>Digital Marketing</option>
+            <option>Development</option>
+            <option>Website Design</option>
+            <option>SaaS Solutions</option>
+            <option>Technical Support</option>
+            <option>Maintenance</option>
+          </select>
+
+          <label for="message">Project Details</label>
+          <textarea id="message" name="message" rows="6" placeholder="Tell us about your goals, timeline, and budget..." required></textarea>
+
+          <button class="btn" type="submit">Submit Inquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>SMMS Services</h3>
+        <p>Professional digital marketing and technology solutions for U.S. clients.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="tel:8445822573">844-582-2573</a></p>
+        <p><a href="mailto:support@smmsservices.com">support@smmsservices.com</a></p>
+        <p><a href="https://smmsservices.com" target="_blank" rel="noopener">smmsservices.com</a></p>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <p><a href="terms.html">Terms & Conditions</a></p>
+        <p><a href="privacy.html">Privacy Policy</a></p>
+        <p><a href="refund.html">Refund Policy</a></p>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year"></span> SMMS Services. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
