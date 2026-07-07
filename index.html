@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional printer setup, WiFi configuration, driver installation and troubleshooting.">
+  <title>Printer Driver Installation &amp; Setup Support</title>
+  <link rel="preconnect" href="https://cdn.livechatinc.com">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="hero" id="top">
+    <div class="hero__overlay"></div>
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Printer Support home">
+        <span class="brand__mark" aria-hidden="true">⌘</span>
+        <span>Printer Support</span>
+      </a>
+      <button class="nav__cta js-open-form" type="button">Start Diagnosis</button>
+    </nav>
+
+    <main class="hero__content">
+      <section class="hero__copy" aria-labelledby="hero-title">
+        <span class="badge">Trusted Printer Support</span>
+        <h1 id="hero-title">Printer Driver Installation &amp; Setup</h1>
+        <p>Professional printer setup, driver installation, Wi-Fi configuration and troubleshooting.</p>
+
+        <form class="search" id="heroSearch" aria-label="Printer model search">
+          <label class="sr-only" for="printerSearch">Enter printer model</label>
+          <input id="printerSearch" name="printerSearch" type="search" placeholder="Enter printer model" autocomplete="off">
+          <button type="submit">Start Diagnosis</button>
+        </form>
+      </section>
+
+      <aside class="status-card" aria-label="Printer support status summary">
+        <div class="status-card__header">
+          <div>
+            <span class="eyebrow">Live compatibility check</span>
+            <h2>Printer Status</h2>
+          </div>
+          <span class="status-card__pulse" aria-hidden="true"></span>
+        </div>
+
+        <div class="status-list">
+          <div class="status-item">
+            <span>Driver Status</span>
+            <strong>Ready to scan</strong>
+          </div>
+          <div class="status-item">
+            <span>WiFi Status</span>
+            <strong>Supported</strong>
+          </div>
+          <div class="status-item">
+            <span>Compatibility</span>
+            <strong>Windows 11</strong>
+          </div>
+        </div>
+
+        <div class="brands" aria-label="Supported Brands">
+          <h3>Supported Brands</h3>
+          <ul>
+            <li>HP</li>
+            <li>Canon</li>
+            <li>Brother</li>
+            <li>Epson</li>
+            <li>Lexmark</li>
+            <li>Samsung</li>
+            <li>Xerox</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+  </header>
+
+  <section class="trust" aria-label="Support benefits">
+    <article class="trust-card">
+      <span class="trust-card__icon" aria-hidden="true">✓</span>
+      <h2>Certified Technicians</h2>
+      <p>Professional guidance for popular printer brands and Windows devices.</p>
+    </article>
+    <article class="trust-card">
+      <span class="trust-card__icon" aria-hidden="true">🔒</span>
+      <h2>Secure Connection</h2>
+      <p>Privacy-focused support flow with protected form submission.</p>
+    </article>
+    <article class="trust-card">
+      <span class="trust-card__icon" aria-hidden="true">⚡</span>
+      <h2>Fast Setup</h2>
+      <p>Quick diagnosis for drivers, wireless setup, and configuration issues.</p>
+    </article>
+    <article class="trust-card">
+      <span class="trust-card__icon" aria-hidden="true">💬</span>
+      <h2>24/7 Live Assistance</h2>
+      <p>Connect with a live technician when automatic setup needs attention.</p>
+    </article>
+  </section>
+
+  <div class="modal" id="leadModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <section class="modal__panel form-panel" role="dialog" aria-modal="true" aria-labelledby="leadTitle" aria-describedby="leadDesc">
+      <button class="modal__close" type="button" data-close-modal aria-label="Close form">×</button>
+      <span class="badge badge--light">Free printer diagnosis</span>
+      <h2 id="leadTitle">Start Your Printer Setup Check</h2>
+      <p id="leadDesc">Enter your details so a technician can review the correct driver and setup path.</p>
+      <form id="leadForm" novalidate>
+        <div class="field">
+          <label for="fullName">Full Name</label>
+          <input id="fullName" name="name" type="text" autocomplete="name" required>
+          <small class="error" id="nameError"></small>
+        </div>
+        <div class="field">
+          <label for="phoneNumber">Phone Number</label>
+          <input id="phoneNumber" name="phone" type="tel" inputmode="numeric" autocomplete="tel" required>
+          <small class="error" id="phoneError"></small>
+        </div>
+        <div class="field">
+          <label for="printerBrand">Printer Brand</label>
+          <input id="printerBrand" name="brand" type="text" list="brandList" required>
+          <datalist id="brandList">
+            <option value="HP"></option><option value="Canon"></option><option value="Brother"></option><option value="Epson"></option><option value="Lexmark"></option><option value="Samsung"></option><option value="Xerox"></option>
+          </datalist>
+          <small class="error" id="brandError"></small>
+        </div>
+        <div class="field">
+          <label for="printerModel">Printer Model</label>
+          <input id="printerModel" name="model" type="text" autocomplete="off" required>
+          <small class="error" id="modelError"></small>
+        </div>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        <button class="primary-btn" type="submit">Start Free Diagnosis</button>
+      </form>
+    </section>
+  </div>
+
+  <div class="modal" id="diagnosticModal" aria-hidden="true">
+    <div class="modal__backdrop"></div>
+    <section class="modal__panel diagnostic-panel" role="dialog" aria-modal="true" aria-labelledby="diagnosticTitle">
+      <div class="scan-screen" id="scanScreen">
+        <div class="window-bar"><span></span><span></span><span></span></div>
+        <div class="diagnostic-header">
+          <div>
+            <h2 id="diagnosticTitle">Printer Diagnostic</h2>
+            <p>Checking printer compatibility</p>
+          </div>
+          <div class="spinner" aria-hidden="true"></div>
+        </div>
+        <div class="progress-meta"><span>Setup progress</span><strong id="progressPercent">0%</strong></div>
+        <div class="progress" aria-label="Diagnostic progress"><div id="progressBar"></div></div>
+        <ol class="steps" id="diagnosticSteps">
+          <li data-step="0"><span></span>Detecting Printer</li>
+          <li data-step="1"><span></span>Checking Internet</li>
+          <li data-step="2"><span></span>Analyzing Configuration</li>
+          <li data-step="3"><span></span>Installing Driver</li>
+          <li data-step="4"><span></span>Preparing Results</li>
+        </ol>
+      </div>
+
+      <div class="result-screen" id="resultScreen" hidden>
+        <div class="warning-icon" aria-hidden="true">!</div>
+        <h2>Setup Incomplete</h2>
+        <p>The automatic setup could not be completed.</p>
+        <p>A live technician can assist with:</p>
+        <ul class="assist-list">
+          <li>Driver Installation</li>
+          <li>WiFi Configuration</li>
+          <li>Printer Offline Errors</li>
+          <li>Print Queue Issues</li>
+        </ul>
+        <div class="benefits">
+          <span>Driver Installation</span>
+          <span>WiFi Setup</span>
+          <span>Printer Configuration</span>
+          <span>Live Expert Assistance</span>
+        </div>
+        <button class="chat-btn" id="chatButton" type="button">Chat with Technician</button>
+        <button class="secondary-btn" id="restartButton" type="button">Restart Diagnosis</button>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
